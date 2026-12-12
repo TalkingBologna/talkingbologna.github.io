@@ -1,0 +1,119 @@
+{
+    "items": [
+        {
+            "id": "navHome",
+            "href": "index-it.html",
+            "text": "Benvenuto"
+        },
+        {
+            "id": "navPugliole",
+            "href": "pugliole-it.html",
+            "text": "Le Pugliole"
+        },
+        {
+            "id": "navLastre",
+            "href": "lastre-it.html",
+            "text": "Le Lastre"
+        },
+        {
+            "id": "navCarracci",
+            "href": "carracci-it.html",
+            "text": "Casa di Ludovico Carracci"
+        },
+        {
+            "id": "navGraziaxx",
+            "href": "graziaxx-it.html",
+            "text": "Grazia Mariana"
+        },
+        {
+            "id": "navChiesasbene",
+            "href": "chiesasbene-it.html",
+            "text": "Chiesa San Benedetto"
+        },
+        {
+            "id": "navSantuariopioggia",
+            "href": "santuariopioggia-it.html",
+            "text": "Santuario della Pioggia"
+        },
+        {
+            "id": "navPioggia1",
+            "href": "pioggia1-it.html",
+            "text": "Paesaggio con San Bartolomeo"
+        },
+        {
+            "id": "navPioggia2",
+            "href": "pioggia2-it.html",
+            "text": "Scultura San Bartolomeo"
+        },
+        {
+            "id": "navPioggia3",
+            "href": "pioggia3-it.html",
+            "text": "Adorazione dei pastori"
+        },
+        {
+            "id": "navManifattura",
+            "href": "manifattura-it.html",
+            "text": "Ex Manifattura Tabacchi"
+        },
+        {
+            "id": "navPittoricarracci",
+            "href": "pittoricarracci-it.html",
+            "text": "I pittori Carracci a Bologna"
+        },
+        {
+            "id": "navCavaticcio",
+            "href": "cavaticcio-it.html",
+            "text": "Centrale idroelettrica del Cavaticcio"
+        },
+        {
+            "id": "navBsmariamaggiore",
+            "href": "bsmariamaggiore-it.html",
+            "text": "Basilica di Santa Maria Maggiore"
+        },
+        {
+            "id": "navStabilevandini",
+            "href": "stabile_legno_vandini-it.html",
+            "text": "Edificio Aldo Vandini in legno"
+        },
+        {
+            "id": "navChiesasancarlo",
+            "href": "chiesasancarlo-it.html",
+            "text": "Chiesa San Carlo Borromeo al Porto"
+        },
+        {
+            "id": "navIntervista_ludovico",
+            "href": "intervista_ludovico-it.html",
+            "text": "Intervista a Ludovico Carracci"
+        },
+        {
+            "id": "navPsontuoso",
+            "href": "psontuoso-it.html",
+            "text": "Portone Sontuoso"
+        },
+        {
+            "id": "navArco3fornasari",
+            "href": "arco3_fornasari-it.html",
+            "text": "Arco 3 abate Fornasari"
+        },
+        {
+            "id": "navArco170madonnagrassa",
+            "href": "arco170_madonna_grassa-it.html",
+            "text": "Arco 170 Madonna Grassa"
+        },
+        {
+            "id": "navArco125_francesi",
+            "href": "arco125_francesi-it.html",
+            "text": "Titolo per arco125_francesi"
+        },
+        {
+            "id": "navArco126_beccari",
+            "href": "arco126_beccari-it.html",
+            "text": "Titolo per arco126_beccari"
+        },
+        {
+            "id": "navChiesasancarlo_dett_chiesa",
+            "href": "chiesasancarlo_dett_chiesa-it.html",
+            "text": "Titolo per chiesasancarlo_dett_chiesa"
+        }
+    ]
+}

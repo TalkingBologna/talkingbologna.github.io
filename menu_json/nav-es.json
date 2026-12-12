@@ -1,0 +1,119 @@
+{
+    "items": [
+        {
+            "id": "navHome",
+            "href": "index-es.html",
+            "text": "Bienvenido"
+        },
+        {
+            "id": "navPugliole",
+            "href": "pugliole-es.html",
+            "text": "El Pugliole"
+        },
+        {
+            "id": "navLastre",
+            "href": "lastre-es.html",
+            "text": "El Lastre"
+        },
+        {
+            "id": "navCarracci",
+            "href": "carracci-es.html",
+            "text": "Casa de Ludovico Carracci"
+        },
+        {
+            "id": "navGraziaxx",
+            "href": "graziaxx-es.html",
+            "text": "Grazia Mariana"
+        },
+        {
+            "id": "navChiesasbene",
+            "href": "chiesasbene-es.html",
+            "text": "Iglesia de San Benedetto"
+        },
+        {
+            "id": "navChiesaPioggia",
+            "href": "chiesapioggia-es.html",
+            "text": "Santuario de la Lluvia"
+        },
+        {
+            "id": "navPioggia1",
+            "href": "pioggia1-es.html",
+            "text": "Paisaje con San Bartolomé"
+        },
+        {
+            "id": "navPioggia2",
+            "href": "pioggia2-es.html",
+            "text": "Escultura de San Bartolomé"
+        },
+        {
+            "id": "navPioggia3",
+            "href": "pioggia3-es.html",
+            "text": "Adoración de los Pastores"
+        },
+        {
+            "id": "navManifattura",
+            "href": "manifattura-es.html",
+            "text": "Ex Fabrica de Tabaco"
+        },
+        {
+            "id": "navPittoricarracci",
+            "href": "pittoricarracci-es.html",
+            "text": "Los Pintores Carracci"
+        },
+        {
+            "id": "navCavaticcio",
+            "href": "cavaticcio-es.html",
+            "text": "Central hidroelctrica de Cavaticcio"
+        },
+        {
+            "id": "navBsmariamaggiore",
+            "href": "bsmariamaggiore-es.html",
+            "text": "Basílica San María Mayor"
+        },
+        {
+            "id": "navStabilevandini",
+            "href": "stabile_legno_vandini-es.html",
+            "text": "Edificio de madera de Aldo Vandini"
+        },
+        {
+            "id": "navChiesasancarlo",
+            "href": "chiesasancarlo-es.html",
+            "text": "Iglesia de San Carlo"
+        },
+        {
+            "id": "navIntervista_ludovico",
+            "href": "intervista_ludovico-es.html",
+            "text": "Entrevista con Ludovico Carracci"
+        },
+        {
+            "id": "navPsontuoso",
+            "href": "psontuoso-es.html",
+            "text": "Puerta suntuosa"
+        },
+        {
+            "id": "navArco3fornasari",
+            "href": "arco3_fornasari-es.html",
+            "text": "Arco 3 Abad Fornasari"
+        },
+        {
+            "id": "navArco170madonnagrassa",
+            "href": "arco170_madonna_grassa-es.html",
+            "text": "Arco 170 Madonna Grassa"
+        },
+        {
+            "id": "navArco125_francesi",
+            "href": "arco125_francesi-es.html",
+            "text": "Titolo per arco125_francesi"
+        },
+        {
+            "id": "navArco126_beccari",
+            "href": "arco126_beccari-es.html",
+            "text": "Titolo per arco126_beccari"
+        },
+        {
+            "id": "navChiesasancarlo_dett_chiesa",
+            "href": "chiesasancarlo_dett_chiesa-es.html",
+            "text": "Titolo per chiesasancarlo_dett_chiesa"
+        }
+    ]
+}
