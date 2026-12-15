@@ -1,4 +1,4 @@
-﻿C:\Users\User\Documents\GitHub\Quadrilatero\DOCS_DA_CONVERTIRE\carracci_en.docx
+﻿\DOCS_DA_CONVERTIRE\carracci_en.docx
 C:\Users\User\Documents\GitHub\Quadrilatero\DOCS_DA_CONVERTIRE\carracci_es.docx
 C:\Users\User\Documents\GitHub\Quadrilatero\DOCS_DA_CONVERTIRE\carracci_fr.docx
 C:\Users\User\Documents\GitHub\Quadrilatero\DOCS_DA_CONVERTIRE\carracci_it.docx

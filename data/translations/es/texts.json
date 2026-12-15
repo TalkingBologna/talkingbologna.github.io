@@ -1,6 +1,6 @@
 {
     "home": {
-        "pageTitle": "Bienvenido al barrio de Porto",
+        "pageTitle": "Bienvenidos a Bolonia",
         "mainText": "",
         "mainText1": "es_index_maintext1.html",
         "mainText2": "es_index_maintext2.html",
@@ -48,7 +48,7 @@
         "navChiesasancarlo": "Iglesia San Carlo Borromeo al Porto"
     },
     "mappa": {
-        "pageTitle": "Mapa del Cuadrilátero",
+        "pageTitle": "Mapa de Bolonia",
         "mainMaps": "Utiliza este mapa interactivo para descubrir puntos de interés a tu alrededor. Haz clic en los marcadores para leer una breve historia y escuchar la audioguía.",
         "headImage": "panorama_bologna.jpg",
         "dettText1": "",

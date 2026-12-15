@@ -1,4 +1,4 @@
-import os
+﻿import os
 import sys
 import subprocess
 
@@ -22,7 +22,7 @@ def main():
     print(f"Modalita Dettaglio: {'Si' if is_dettaglio else 'No'}")
 
     # Percorsi dei repository
-    base_dir = r"C:\Users\User\Documents\GitHub\Quadrilatero"
+    base_dir = r"talkingbologna.github.io"
     trasfer_script = os.path.join(base_dir, "trasfer_in_qrtp.py")
 
     # 1. Verifiche preliminari sui file del dettaglio

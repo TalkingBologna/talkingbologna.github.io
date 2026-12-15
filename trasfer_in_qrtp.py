@@ -19,7 +19,7 @@ def main():
     page_name = clean_args[0]
     langs = ["it", "en", "es", "fr"]
 
-    src_base = r"C:\Users\User\Documents\GitHub\Quadrilatero"
+    src_base = r"C:\Users\User\Documents\GitHub\talkingbologna.github.io"
     dst_base = r"C:\Users\User\Documents\GitHub\QuartierePorto"
 
     suffix = "_dettaglio" if is_dettaglio else ""

@@ -1,6 +1,6 @@
 {
     "home": {
-        "pageTitle": "Welcome to the Porto neighborhood",
+        "pageTitle": "Welcome to Bologna",
         "mainText": "",
         "mainText1": "en_index_maintext1.html",
         "mainText2": "en_index_maintext2.html",
@@ -48,7 +48,7 @@
         "navChiesasancarlo": "Church San Carlo Borromeo al Porto"
     },
     "mappa": {
-        "pageTitle": "Map of the Quadrilateral",
+        "pageTitle": "Map of Bologna",
         "mainMaps": "Use this interactive map to discover points of interest around you. Click on the markers to read a brief story and listen to the audio guide.",
         "headImage": "panorama_bologna.jpg",
         "dettText1": "",

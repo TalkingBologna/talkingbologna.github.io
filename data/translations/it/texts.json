@@ -1,6 +1,6 @@
 {
     "home": {
-        "pageTitle": "Benvenuti al quartiere Porto",
+        "pageTitle": "Benvenuti a Bologna",
         "mainText": "",
         "mainText1": "it_index_maintext1.html",
         "mainText2": "it_index_maintext2.html",
@@ -48,7 +48,7 @@
         "navChiesasancarlo": "Chiesa San Carlo Borromeo al Porto"
     },
     "mappa": {
-        "pageTitle": "Mappa del Quadrilatero",
+        "pageTitle": "Mappa di Bologna",
         "mainMaps": "Usa questa mappa interattiva per scoprire i punti di interesse intorno a te. Clicca sui segnaposto per leggere una breve storia e ascoltare l'audioguida.",
         "headImage": "panorama_bologna.jpg",
         "dettText1": "",

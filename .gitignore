@@ -1,6 +1,12 @@
 # File temporanei e di sistema
 *.bat
 *.zip
+_backup_script_originale/
+aggiorna_percorsi_tb.py
+chiave_mainText.csv
+chiave_pageTitle.csv
+elenco_file_trovati.txt
+sessione_texts_json
 
 # File sorgenti che NON fanno parte del codice
 # Vanno esclusi se devono essere trasformati in JSON
